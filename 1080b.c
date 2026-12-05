@@ -1,3 +1,13 @@
+/* --------------------------------------------------------------------------
+Disciplina  : Algortimo e Estrutura de Dados 2026S1
+Nome        : Kauan Bócoli
+Linguagem   : C
+Problema    : https://judge.beecrowd.com/pt/problems/view/1080
+Data        : 24/08/2026
+Objetivo    : "Twist" do 1080 com alocacao dinamica
+Dificuldade : Nenhum
+Uso de IA   : Nenhum
+-------------------------------------------------------------------------- */
 #include <stdio.h>
 #include <stdlib.h>
 
