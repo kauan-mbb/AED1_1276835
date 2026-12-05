@@ -1,3 +1,13 @@
+/* --------------------------------------------------------------------------
+Disciplina  : Algortimo e Estrutura de Dados 2026S1
+Nome        : Kauan Bocoli
+Linguagem   : C
+Problema    : https://judge.beecrowd.com/pt/problems/view/2448
+Data        : Outubro/2026
+Objetivo    : Calcular a distancia percorrida pelo carteiro para entregar encomendas.
+Dificuldade : Encontrar rapidamente a posicao de cada casa sem percorrer o vetor inteiro.
+Uso de IA   : Nenhuma
+-------------------------------------------------------------------------- */
 #include <stdio.h>
 #include <stdlib.h>
 
