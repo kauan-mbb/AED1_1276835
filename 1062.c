@@ -1,3 +1,13 @@
+/* --------------------------------------------------------------------------
+Disciplina  : Algortimo e Estrutura de Dados 2026S1
+Nome        : Kauan Bocoli
+Linguagem   : C
+Problema    : https://judge.beecrowd.com/pt/problems/view/1062
+Data        : Setembro/2026
+Objetivo    : OOrganizar Vagoes usando Push e pop
+Dificuldade : Adaptar o push e pop para o coontexto do problema
+Uso de IA   : Entender esse adaptacao citada assima
+-------------------------------------------------------------------------- */
 #include <stdio.h>
 #include <stdlib.h>
 
