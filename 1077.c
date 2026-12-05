@@ -1,3 +1,13 @@
+/* --------------------------------------------------------------------------
+Disciplina  : Algortimo e Estrutura de Dados 2026S1
+Nome        : Kauan Bocoli
+Linguagem   : C
+Problema    : https://judge.beecrowd.com/pt/problems/view/1077
+Data        : Outubro/2026.
+Objetivo    : Converter expressoes matematicas da notacao infixa para posfixa.
+Dificuldade : Controlar a precedencia dos operadores e os parenteses usando pilha.
+Uso de IA   : Usada para entender a logica de posfixa e Infixa.
+-------------------------------------------------------------------------- */
 #include <stdio.h>
 #include <stdlib.h>
 
