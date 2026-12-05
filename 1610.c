@@ -1,3 +1,13 @@
+/* --------------------------------------------------------------------------
+Disciplina  : Algortimo e Estrutura de Dados 2026S1
+Nome        : Kauan Bocoli
+Linguagem   : C
+Problema    : https://judge.beecrowd.com/pt/problems/view/1610
+Data        : 17/11/26
+Objetivo    : Verificar se existe um ciclo no grafo de tarefas.
+Dificuldade : MUITA, apenas isso.
+Uso de IA   : Praticamente pra tudo pois precisei pra entregar a tempo;
+-------------------------------------------------------------------------- */
 #include <stdio.h>
 #include <stdlib.h>
 
