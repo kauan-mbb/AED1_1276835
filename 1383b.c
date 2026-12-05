@@ -7,7 +7,7 @@ Data        : 24/08/2026
 Objetivo    : Implementacao do malloc no 1383
 Dificuldade : Nenhuma, apenas a que ja tive na versao anterior
 Uso de IA   : Nehum
--------------------------------------------------------------------------- *
+-------------------------------------------------------------------------- */
 
 #include <stdio.h>
 #include <stdlib.h>
