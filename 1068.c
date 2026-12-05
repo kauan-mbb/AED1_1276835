@@ -1,3 +1,14 @@
+/* --------------------------------------------------------------------------
+Disciplina  : Algortimo e Estrutura de Dados 2026S1
+Nome        : Kauan Bocoli
+Linguagem   : C
+Problema    : https://judge.beecrowd.com/pt/problems/view/1068
+Data        : setembro/26
+Objetivo    : Verificar se os parenteses de uma expressao estao balanceados.
+Dificuldade : Identificar quando existe um fechamento sem abertura correspondente
+              e quando sobram parenteses abertos.
+Uso de IA   : Usada para correcao para que o beecrowd aceitasse.
+-------------------------------------------------------------------------- */
 #include <stdio.h>
 #include <stdlib.h>
 
